@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    * { box-sizing: border-box; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+}
+
+@layer components {
+    .badge-easy {
+        @apply bg-emerald-500/20 text-emerald-400 border border-emerald-500/30;
+    }
+    .badge-medium {
+        @apply bg-amber-500/20 text-amber-400 border border-amber-500/30;
+    }
+    .badge-hard {
+        @apply bg-red-500/20 text-red-400 border border-red-500/30;
+    }
+
+    .btn-primary {
+        @apply bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-6 py-3 rounded-xl transition-all;
+    }
+    .btn-ghost {
+        @apply bg-slate-800 hover:bg-slate-700 text-white font-semibold px-6 py-3 rounded-xl transition-all;
+    }
+
+    .card {
+        @apply bg-slate-900 border border-white/5 rounded-2xl p-6;
+    }
+
+    .input {
+        @apply w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-500
+               focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500/50 transition-colors;
+    }
+
+    .sidebar-link {
+        @apply flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300
+               hover:bg-white/10 hover:text-white transition-all duration-200 text-sm font-semibold;
+    }
+    .sidebar-link.active {
+        @apply bg-indigo-600 text-white shadow-lg shadow-indigo-900/50;
+    }
+}
+
+/* Syne display font */
+.font-display { font-family: 'Syne', sans-serif; }
